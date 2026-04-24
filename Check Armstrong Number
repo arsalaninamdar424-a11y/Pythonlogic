@@ -1,0 +1,3 @@
+def armstrong(n):
+    power = len(str(n))
+    return n == sum(int(d)**power for d in str(n))
